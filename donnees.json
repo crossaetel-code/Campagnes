@@ -1,70 +1,5 @@
 [
   {
-    "debut": "2022-04-18",
-    "fin": "2027-04-18",
-    "zone": "Parc éolien YEU",
-    "coords": [
-      46.85,
-      -2.35
-    ],
-    "navire": "NANOPLON",
-    "obs": "Déploiement de bouées océanographiques pour suivre la turbidité ambiante du milieu. La campagne scientifique dure 5 ans et des interventions de maintenance periodique auront lieu tous les 2 mois.",
-    "ref": "/",
-    "categorie": "travaux"
-  },
-  {
-    "debut": "2025-07-01",
-    "fin": "2028-12-31",
-    "zone": "Belle Île – Hoedic",
-    "coords": [
-      47.28668,
-      -2.93335
-    ],
-    "navire": "BNS OOSTENDE",
-    "obs": "Essais et recette des navires du programme MCMV Benelux, chasseurs de mines. Mise en place de réflecteurs acoustiques sur le fond sableux entre 30 et 50m. Emission sonar et de différents matériels acoustiques",
-    "ref": "/",
-    "categorie": "travaux"
-  },
-  {
-    "debut": "2025-07-15",
-    "fin": "2028-05-01",
-    "zone": "Fort Boyard",
-    "coords": [
-      45.95,
-      -1.32
-    ],
-    "navire": "EMPEDOCLE",
-    "obs": "Travaux de protection du Fort Boyard",
-    "ref": "/",
-    "categorie": "travaux"
-  },
-  {
-    "debut": "2026-05-23",
-    "fin": "2026-10-30",
-    "zone": "Frontière espagnole",
-    "coords": [
-      43.4,
-      -1.8
-    ],
-    "navire": "NG WORKER \nNKT VICTORIA\nG/V AR LAERES",
-    "obs": "Interconnexion électrique entre la France et l’Espagne - INELFE (40)",
-    "ref": "/",
-    "categorie": "travaux"
-  },
-  {
-    "debut": "2026-09-01",
-    "fin": "2027-12-31",
-    "zone": "Pointe de Quiberon",
-    "coords": [
-      47.49122,
-      -2.99927
-    ],
-    "navire": "MCMPF4 SCHEVENINGEN\nMCMPF5 BRUGGE\nINSPECTOR 125 MHU",
-    "obs": "Essais en mer de navires – drones en mer et à quai",
-    "ref": "N° 26067380",
-    "categorie": "travaux"
-  },
-  {
     "debut": "2023-05-01",
     "fin": "2023-08-31",
     "zone": "OUEST OLERON",
@@ -1421,8 +1356,8 @@
     "fin": "2027-02-28",
     "zone": "BELLE ILE",
     "coords": [
-      47.41322,
-      -3.40576
+      45.8,
+      -2.5
     ],
     "navire": "REBORN",
     "obs": "Mesures d'effort dans un systeme marin soumis aux vagues",
@@ -1441,5 +1376,135 @@
     "obs": "Etude sur cables sous-marins",
     "ref": "N°2026/284",
     "categorie": "campagnes"
+  },
+  {
+    "debut": "2022-04-18",
+    "fin": "2027-04-18",
+    "zone": "Parc éolien YEU",
+    "coords": [
+      46.85,
+      -2.35
+    ],
+    "navire": "NANOPLON",
+    "obs": "Déploiement de bouées océanographiques pour suivre la turbidité ambiante du milieu. La campagne scientifique dure 5 ans et des interventions de maintenance periodique auront lieu tous les 2 mois.",
+    "ref": "/",
+    "categorie": "travaux"
+  },
+  {
+    "debut": "2025-07-01",
+    "fin": "2028-12-31",
+    "zone": "Belle Île – Hoedic",
+    "coords": [
+      47.28668,
+      -2.93335
+    ],
+    "navire": "BNS OOSTENDE",
+    "obs": "Essais et recette des navires du programme MCMV Benelux, chasseurs de mines. Mise en place de réflecteurs acoustiques sur le fond sableux entre 30 et 50m. Emission sonar et de différents matériels acoustiques",
+    "ref": "/",
+    "categorie": "travaux"
+  },
+  {
+    "debut": "2025-07-15",
+    "fin": "2028-05-01",
+    "zone": "Fort Boyard",
+    "coords": [
+      45.95,
+      -1.32
+    ],
+    "navire": "EMPEDOCLE",
+    "obs": "Travaux de protection du Fort Boyard",
+    "ref": "/",
+    "categorie": "travaux"
+  },
+  {
+    "debut": "2025-10-28",
+    "fin": "2028-12-31",
+    "zone": "Seignosse",
+    "coords": [
+      45.8,
+      -2.5
+    ],
+    "navire": "TSM BERGEN\nMARIA",
+    "obs": "Interconnexion électrique entre la France et l’Espagne - INELFE (40)",
+    "ref": "N° 2025/206",
+    "categorie": "travaux"
+  },
+  {
+    "debut": "2026-03-20",
+    "fin": "2028-12-31",
+    "zone": "Capbreton",
+    "coords": [
+      44.65,
+      -1.75
+    ],
+    "navire": "TSM OUESSANT\nFUNGY",
+    "obs": "Interconnexion électrique entre la France et l’Espagne - INELFE (40)",
+    "ref": "N° 2026/040",
+    "categorie": "travaux"
+  },
+  {
+    "debut": "2026-05-21",
+    "fin": "2028-12-31",
+    "zone": "Capbreton",
+    "coords": [
+      44.65,
+      -1.75
+    ],
+    "navire": "MONNA LISA\nLEONARDO DA VINCI\nNG WORKER\nNJORD R\nNORMAND PACIFIC\nC-INSTALLER\nGO ELECTRA",
+    "obs": "Interconnexion électrique entre la France et l’Espagne - INELFE (40 et 33)",
+    "ref": "N° 2026/067",
+    "categorie": "travaux"
+  },
+  {
+    "debut": "2026-05-23",
+    "fin": "2026-10-30",
+    "zone": "Frontière espagnole",
+    "coords": [
+      43.4,
+      -1.8
+    ],
+    "navire": "NG WORKER \nNKT VICTORIA\nG/V AR LAERES",
+    "obs": "Interconnexion électrique entre la France et l’Espagne - INELFE (40)",
+    "ref": "/",
+    "categorie": "travaux"
+  },
+  {
+    "debut": "2026-09-01",
+    "fin": "2027-12-31",
+    "zone": "Pointe de Quiberon",
+    "coords": [
+      47.49122,
+      -2.99927
+    ],
+    "navire": "MCMPF4 SCHEVENINGEN\nMCMPF5 BRUGGE\nINSPECTOR 125 MHU",
+    "obs": "Essais en mer de navires – drones en mer et à quai",
+    "ref": "N° 26067380",
+    "categorie": "travaux"
+  },
+  {
+    "debut": "2026-10-17",
+    "fin": "2028-12-31",
+    "zone": "Banc de Guérande",
+    "coords": [
+      47.15,
+      -2.5
+    ],
+    "navire": "TVO MARINER",
+    "obs": "Opérations de réparation d'un câble inter éolien dans le cadre de la maintenance du parc éolien en mer du Banc de Guérande.",
+    "ref": "/",
+    "categorie": "travaux"
+  },
+  {
+    "debut": "2026-12-18",
+    "fin": "2027-05-31",
+    "zone": "Capbreton",
+    "coords": [
+      44.65,
+      -1.75
+    ],
+    "navire": "NKT VICTORIA\nNG WORKER",
+    "obs": "Projet INELFE",
+    "ref": "N°2026/308",
+    "categorie": "travaux"
   }
 ]
